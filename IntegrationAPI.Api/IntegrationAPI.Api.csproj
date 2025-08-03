@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.5" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.8" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IntegrationAPI.Application\IntegrationAPI.Application.csproj" />
+    <ProjectReference Include="..\IntegrationAPI.Domain\IntegrationAPI.Domain.csproj" />
+    <ProjectReference Include="..\IntegrationAPI.Infrastructure\IntegrationAPI.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
